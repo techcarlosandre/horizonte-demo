@@ -7,7 +7,9 @@ Dashboard corporativo inteligente de BI (Business Intelligence) e monitoramento 
 > **Nota:** O código-fonte deste projeto é proprietário e mantido de forma privada. Esta página serve como vitrine técnica, demonstração de arquitetura e usabilidade.
 
 *   🌐 **Acesse a aplicação rodando:** [Clique aqui para acessar o Deploy Ativo](https://projetos.techcarlos.com.br/horizonte)
-*   🎥 **Vídeo de Demonstração (Walkthrough):** [Assista ao funcionamento na prática](https://github.com/techcarlosandre/portfolio-carlos/raw/main/public/horizonte/horizonte-app_opt.mp4)
+*   🎥 **Vídeo de Demonstração (Walkthrough):**
+    
+    <video src="https://github.com/techcarlosandre/horizonte-demo/raw/main/public/horizonte-app.webm" width="100%" controls></video>
 
 ---
 
